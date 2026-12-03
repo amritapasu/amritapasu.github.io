@@ -4,275 +4,200 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Amrita Pasupathy</title>
+<meta name="description" content="Amrita Pasupathy is a computer science undergraduate at Caltech studying how AI models build, update, and use memory across language, vision, and multimodal data.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap" rel="stylesheet">
 <style>
-/* VOICE  everyday-academic: calm, precise, a researcher's home page
-   IDEA   a plate from a neuroscience atlas: an index linking the pieces of memory
-   PICTURE a memory graph: one index node joining four projects, each ringed by its component pieces
-   COLOUR white ground, ink, prussian blue leading, carmine accent for the current work
-   TYPE   Literata (display) + Inter (text)
-   LAYOUT name and summary across the top, plate full width beneath; sections as two-column rows (label | content); stacks under 600px */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e8eaef);--soft:light-dark(#5a6170,#9aa3b2);--rule:light-dark(#e3e6ec,#262b35);--pane:light-dark(#f4f7fb,#151a22);--blue:light-dark(#0b4f8a,#7fb6ea);--red:light-dark(#c1121f,#ff6b74)}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-a{color:var(--blue);text-underline-offset:3px}
-a:hover{color:var(--red)}
-a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
-.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,16px)}
-nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule)}
-nav .wrap{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;padding-block:12px}
-nav b{font:600 17px Literata,Georgia,serif;margin-right:auto}
-nav a{color:var(--ink);text-decoration:none;font-size:14px;padding:6px 0}
-nav a:hover{color:var(--blue)}
-header{padding:clamp(28px,5vw,56px) 0 12px}
-h1{font:600 clamp(38px,6vw,56px)/1.05 Literata,Georgia,serif;letter-spacing:-.02em;margin:0 0 10px}
-.sub{font:400 clamp(19px,2.4vw,23px)/1.3 Literata,Georgia,serif;color:var(--blue);margin:0 0 18px}
-.top{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px 48px;align-items:end}
-.top p{margin:0;max-width:62ch}
-.contact{list-style:none;margin:0;padding:0;font-size:15px;display:grid;gap:6px}
-.contact span{color:var(--soft);display:inline-block;width:5.5em}
-.plate{margin:26px 0 4px;background:var(--pane);border-block:1px solid var(--rule)}
-.fig{position:relative;height:clamp(300px,34vw,400px)}
-.fig>svg{position:absolute;inset:0;width:100%;height:100%}
-.cap{font-size:14px;color:var(--soft);padding:10px 0 14px;max-width:80ch}
-svg text{paint-order:stroke;stroke:var(--pane);stroke-width:4px;font-family:Inter,sans-serif}
-svg a{cursor:pointer}
-svg a:focus-visible circle.n{stroke:var(--red);stroke-width:3}
-section{border-top:1px solid var(--rule);padding:clamp(28px,4vw,48px) 0}
-section:first-of-type{border-top:0}
-.row{display:grid;grid-template-columns:minmax(0,13rem) minmax(0,1fr);gap:16px 40px}
-h2{font:600 26px/1.15 Literata,Georgia,serif;letter-spacing:-.01em;margin:0}
-h3{font:600 18px/1.3 Literata,Georgia,serif;margin:0}
-.item{margin:0 0 30px}
-.item:last-child{margin-bottom:0}
-.meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;align-items:baseline}
-.when{color:var(--soft);font-size:14px;white-space:nowrap}
-.who{color:var(--soft);font-size:15px;margin:2px 0 8px}
-.item ul{margin:0;padding-left:1.1em}
-.item li{margin:0 0 6px;max-width:72ch}
-.now{color:var(--red);font-size:13px;font-weight:600;margin-left:8px}
-.lead{max-width:70ch;margin:0 0 14px}
-.kv{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 20px;margin:0}
-.kv dt{color:var(--soft);font-size:15px}
-.kv dd{margin:0}
-.talk{margin:0 0 14px;max-width:76ch}
-.talk i{font-family:Literata,Georgia,serif;font-style:italic}
-footer{border-top:1px solid var(--rule);padding:28px 0 40px;color:var(--soft);font-size:14px}
-@media(max-width:820px){.top{grid-template-columns:minmax(0,1fr);align-items:start}}
-@media(max-width:600px){.fig{height:440px}.row{grid-template-columns:minmax(0,1fr)}.kv{grid-template-columns:minmax(0,1fr)}.kv dd{margin-bottom:8px}nav b{width:100%}}
-@media(prefers-reduced-motion:no-preference){.pulse{animation:p 2.8s ease-in-out infinite}@keyframes p{0%,100%{opacity:.25}50%{opacity:.7}}}
+/* Design notes
+   Feel     clean, elegant, scannable academic home page
+   Colour   paper #ffffff, ink #23262e, grey #6b707b, rule #ece9e4,
+            orange #c4621c for small accents, soft orange #ffe1c4 as a marker highlight
+   Type     Roboto throughout: light (300) for reading, regular (400) for emphasis, medium (500) for titles
+   Layout   one centred column; photo and name on top, link row, updates, research grouped by theme */
+:root{
+  color-scheme:light dark;
+  --paper:light-dark(#ffffff,#15161a);
+  --ink:light-dark(#23262e,#ecebe8);
+  --grey:light-dark(#6b707b,#a4a6ad);
+  --rule:light-dark(#ece9e4,#2a2b30);
+  --orange:light-dark(#c4621c,#f0a066);
+  --deep:light-dark(#8f3f10,#f3b384);
+  --tint:light-dark(#fff5ec,#1f1a16);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:24px}
+body{margin:0;background:var(--paper);color:var(--ink);font:300 17px/1.7 Roboto,"Helvetica Neue",Arial,sans-serif;font-feature-settings:"kern","liga"}
+a{color:var(--deep);text-decoration:none}
+a:hover{color:var(--orange)}
+a:focus-visible{outline:2px solid var(--orange);outline-offset:3px;border-radius:2px}
+mark{background:none;color:inherit}
+
+.band{background:var(--tint);border-bottom:1px solid color-mix(in srgb,var(--orange) 18%,transparent)}
+.band .page{padding-bottom:40px}
+.page{max-width:50rem;margin:0 auto;padding:56px 24px 64px}
+
+/* header */
+.intro{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 28px;align-items:center}
+.photo{width:128px;height:128px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 3px var(--paper),0 0 0 5px var(--orange)}
+h1{font-weight:500;font-size:40px;line-height:1.1;letter-spacing:-.01em;margin:0 0 6px}
+.title{margin:0 0 12px;color:var(--grey)}
+.title b{color:var(--ink);font-weight:500}
+.email{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:16px;color:var(--deep);letter-spacing:.01em}
+.email svg{width:16px;height:16px;flex:none}
+.links{display:flex;flex-wrap:wrap;gap:4px 22px;list-style:none;margin:0;padding:0;font-size:16px}
+.links a{display:inline-flex;align-items:center;gap:7px}
+.links svg{width:15px;height:15px;flex:none}
+.bio{margin:28px 0 0}
+.bio p{margin:0 0 12px}
+.seeking{color:var(--ink)}
+.seeking::before{content:"";display:inline-block;width:.5em;height:.5em;border-radius:50%;background:var(--orange);margin-right:.55em;vertical-align:.1em}
+
+/* sections */
+section{margin-top:52px;padding-top:28px;border-top:1px solid var(--rule)}
+main>section:first-child{border-top:0;margin-top:28px}
+main{font-size:16px}
+h2{font-weight:400;font-size:23px;line-height:1.2;margin:0 0 20px;color:var(--deep)}
+.theme{font-style:italic;color:var(--orange);font-size:15px;margin:26px 0 8px}
+.theme:first-of-type{margin-top:0}
+
+/* entries */
+.entry{margin:0 0 22px}
+.entry:last-child{margin-bottom:0}
+.entry h3{font-weight:500;font-size:16.5px;line-height:1.35;margin:0}
+.venue{color:var(--grey);font-size:14.5px;margin:2px 0 6px}
+.entry p{margin:0}
+.now{font-weight:400;font-style:normal;font-size:12.5px;color:var(--deep);background:var(--tint);border:1px solid color-mix(in srgb,var(--orange) 35%,transparent);border-radius:99px;padding:1px 9px;margin-left:10px;vertical-align:2px;white-space:nowrap}
+
+/* updates and talks */
+.updates,.talks{list-style:none;margin:0;padding:0}
+.updates li{display:grid;grid-template-columns:7.2rem minmax(0,1fr);gap:16px;margin:0 0 8px}
+.updates time{color:var(--grey);font-size:14.5px;padding-top:.1em}
+.talks li{margin:0 0 12px}
+.talks i{font-style:italic}
+
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--rule);color:var(--grey);font-size:14.5px}
+footer p{margin:0}
+
+@media (max-width:560px){
+  body{font-size:16.5px}
+  main{font-size:15.5px}
+  .page{padding-top:36px}
+  .intro{grid-template-columns:minmax(0,1fr)}
+  .photo{width:104px;height:104px}
+  h1{font-size:34px}
+  .updates li{grid-template-columns:minmax(0,1fr);gap:0;margin-bottom:12px}
+}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b>Amrita Pasupathy</b><a href="#research">Research</a><a href="#projects">Projects</a><a href="#talks">Talks</a><a href="#teaching">Teaching &amp; service</a><a href="#education">Education</a></div></nav>
+<div class="band"><div class="page">
 
-<div class="wrap">
-<header>
-  <div class="top">
-    <div>
-      <h1>Amrita Pasupathy</h1>
-      <p class="sub">AI memory and representation across modalities</p>
-      <p>I'm a computer science undergraduate at Caltech studying how AI models build memory: how the modality of their input shapes what they encode, and how their representations change when new information arrives. I use the brain's memory systems as a guide, and my current work asks how a model can take in new knowledge in a form it can actually use.</p>
-    </div>
-    <ul class="contact">
-      <li><span>Email</span>apasupat@caltech.edu</li>
-      <li><span>GitHub</span><a href="https://github.com/amritapasu">amritapasu</a></li>
-      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/amrita-pasupathy">amrita-pasupathy</a></li>
-      <li><span>Location</span>Pasadena, CA</li>
+<header class="intro">
+  <!-- Add a square headshot named photo.jpg next to this file; without it, the page simply shows no photo. -->
+  <img class="photo" src="photo.jpg" alt="Amrita Pasupathy" width="128" height="128" onerror="this.remove()">
+  <div>
+    <h1>Amrita Pasupathy</h1>
+    <p class="title">Computer Science @ Caltech, Undergraduate Class of ’27</p>
+    <p class="email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg><span>apasupat@caltech.edu</span></p>
+    <ul class="links">
+      <li><a href="cv.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h8M8 9h2"/></svg>CV</a></li>
+      <li><a href="https://github.com/amritapasu"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/amrita-pasupathy"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-2.08 3.37-2.08 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.064 2.064 0 1 1 0-4.128 2.064 2.064 0 0 1 0 4.128zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a></li>
     </ul>
   </div>
 </header>
+
+<div class="bio">
+  <p>I study <em>how AI models form memory</em>. I want to understand what models retain from the different modalities they see, how that knowledge changes as they learn something new, and whether they can reliably recall and apply it. I often draw on how human memory works as a starting point for my ideas.</p>
+  <p>I currently work with Prof. Yisong Yue on integrating new knowledge into LLMs using an auxiliary parametric memory. Before that, I investigated multimodal embedding spaces with Prof. Matt Thomson and applied machine learning to earthquake modeling with Prof. Domniki Asimaki.</p>
+  <p>Outside the lab, I lead Caltech's Undergraduate Computer Science Club (UGCS).</p>
+  <p class="seeking">I'm applying to PhD programs for Fall 2027.</p>
 </div>
+</div></div>
+<div class="page" style="padding-top:8px">
 
-<div class="plate">
-  <div class="wrap">
-    <div class="fig"><svg id="g" role="img" aria-label="Diagram: a central memory index linking four research projects"></svg></div>
-    <p class="cap">Inspired by Hippocampal Index Theory, which describes memory as an index linking the pieces of an experience. Each node is one of my research projects, ringed by the pieces it works with. Select a node to read about it.</p>
+<main>
+
+<section id="updates" aria-labelledby="updates-h">
+  <h2 id="updates-h">Updates</h2>
+  <ul class="updates">
+    <li><time>Sept 2026</time><span>Became president of the Undergraduate Computer Science Club.</span></li>
+    <li><time>Summer 2026</time><span>Presented my knowledge-integration work at SURF Seminar Day as a Candace Rypisi SURF Fellow.</span></li>
+    <li><time>Jan 2026</time><span>Started as a teaching assistant for CS 148a: Deep Learning.</span></li>
+  </ul>
+</section>
+
+<section id="research" aria-labelledby="research-h">
+  <h2 id="research-h">Research</h2>
+
+  <p class="theme">Memory in Language Models</p>
+  <div class="entry" id="knowledge">
+    <h3>Teaching Language Models New Knowledge Through Imputation<span class="now">current</span></h3>
+    <p class="venue">Yue Lab, Caltech, 2026 · with Lauren Hyoseo Yoon and Prof. Yisong Yue</p>
+    <p>An auxiliary memory learns new documents by filling in their masked spans, the way a student tests themselves. Even random masking <mark>matched MeMo and nearly tripled Cartridges</mark> on multi-hop QA; I'm now extending it to long multimodal documents.</p>
   </div>
-</div>
 
-<main class="wrap">
+  <p class="theme">Multimodal Representations</p>
+  <div class="entry">
+    <h3>Choosing Embeddings for Brain-Inspired Image Memory</h3>
+    <p class="venue">Thomson Lab, Caltech, 2025 · with Surya Narayanan Hari and Prof. Matt Thomson</p>
+    <p>Inspired by Hippocampal Index Theory, I proposed representing images as graphs of their components for more editable generation, and found that <mark>multimodal embeddings best separate objects by animacy and size</mark>, the basis for my graph-building pipeline.</p>
+  </div>
 
-<section id="research" class="row">
-  <h2>Research</h2>
-  <div>
-    <div class="item" id="yue">
-      <div class="meta"><h3>Yue Lab, Caltech: Synthetic data-driven knowledge integration for LLMs<span class="now">Current</span></h3><span class="when">Apr 2026 – present</span></div>
-      <p class="who">Candace Rypisi SURF Fellow · Advised by Lauren Hyoseo Yoon and Prof. Yisong Yue</p>
-      <ul>
-        <li>Developing an auxiliary parametric memory that lets an unchanged base LLM answer questions about new documents without retraining. I proposed training the memory through imputation (filling in masked spans of a document), so it learns hidden relationships while preserving the document's structure.</li>
-        <li>On MuSiQue (multi-hop QA), showed that imputation with simple random masking matches the prior memory method MeMo (11.7% vs. 12.0% answer F1) and nearly triples Cartridges (4.08%).</li>
-        <li>Showed that rewriting documents into study materials with an LLM before masking (Active Reading and WRAP recipes) raises answer F1 on FRAMES by 48% (10.1% to 14.9%).</li>
-        <li>Extending this work to long multimodal documents by converting them into text study materials and training a soft-token memory with a frozen diffusion language model as the imputer. Early results show the model can often recall a document but not apply it to answer questions.</li>
-      </ul>
-    </div>
-    <div class="item" id="thomson">
-      <div class="meta"><h3>Thomson Lab, Caltech: Single- and multimodal image embedding analysis</h3><span class="when">Apr 2025 – Aug 2025</span></div>
-      <p class="who">Burger SURF Fellow · Advised by Surya Narayanan Hari and Prof. Matt Thomson</p>
-      <ul>
-        <li>Proposed representing each image as a graph of its components, inspired by Hippocampal Index Theory, and compared single-modal (ViT, DINOv2) and multimodal (CLIP, ImageBind) embeddings to choose which the graphs should use.</li>
-        <li>Found that ViT groups images by geometric similarity while CLIP groups them by semantic similarity, quantified with GPT-4o scoring and CLIP embeddings of image captions.</li>
-        <li>Using PCA on six datasets from Harvard's Konkle Lab, showed that multimodal models most consistently separate objects by animacy and real-world size.</li>
-        <li>Built a pipeline that constructs component graphs from multimodal embeddings, giving image diffusion models a part-by-part map of each scene to steer edits to individual components.</li>
-      </ul>
-    </div>
-    <div class="item" id="asimaki">
-      <div class="meta"><h3>Asimaki Group, Caltech: GMM-consistent velocity profiles</h3><span class="when">Jun 2024 – Mar 2025</span></div>
-      <p class="who">Carl F. Braun SURF Fellow · Advised by G. Lavrentiadis, F. Xia, and Prof. D. Asimaki</p>
-      <ul>
-        <li>Developed an equation for seismic velocity profiles (how wave speed in the ground changes with depth) that captures impedance contrasts and surface-wave reflections, two effects the current standard (Al Atik and Abrahamson, 2021) omits, so simulated site amplification can match ground-motion model predictions.</li>
-        <li>Fit the equation's parameters with the Ensemble Kalman Method, a derivative-free optimizer, parallelized to run 100 iterations in 2–3 hours.</li>
-        <li>Achieved 3% average relative L2 error on simulated profiles but 26% on real ones, and narrowed the real-data gap to two likely causes: an overly constrained equation or a too-local search.</li>
-      </ul>
-    </div>
+  <p class="theme">Machine Learning for Science</p>
+  <div class="entry">
+    <h3>Machine Learning for Earthquake Velocity Profiles</h3>
+    <p class="venue">Asimaki Group, Caltech, 2024 · with Dr. Grigorios Lavrentiadis, Feiruo Xia, and Prof. Domniki Asimaki</p>
+    <p>A velocity profile equation that captures effects the current standard omits, fit with the Ensemble Kalman Method to <mark>3% average error on simulated profiles</mark>.</p>
   </div>
 </section>
 
-<section id="projects" class="row">
-  <h2>Projects</h2>
-  <div>
-    <div class="item" id="perona">
-      <div class="meta"><h3>StructTimeVAE: Pedestrian trajectory prediction with an evolving scene</h3><span class="when">2026</span></div>
-      <p class="who">CS 186 two-person research project</p>
-      <ul>
-        <li>Co-developed an extension of the trajectory model ContextVAE that replaces its static scene map with a recurrent memory module updated at every timestep. On the Stanford Drone Dataset, it lowered best-of-20 average displacement error by 21% vs. a no-scene ablation and 24% vs. a static-scene ablation (11.25 px, about 0.38 m).</li>
-        <li>Designed separate encoders for pedestrian motion and social interactions, the conditional VAE that combines them with the scene, and a non-autoregressive decoder conditioned on each timestep's scene.</li>
-      </ul>
-    </div>
-    <div class="item">
-      <div class="meta"><h3>Diffusion priors for molecular crystal structure recovery</h3><span class="when">2026</span></div>
-      <p class="who">CS 163 team research project</p>
-      <ul>
-        <li>Building 3D diffusion priors to recover crystal structures from electron diffraction; converted 20,000 CIF files into 64³ voxel grids retaining 99.1% of the original variance.</li>
-        <li>Used uniform scaling and global normalization so atoms keep their shape and potentials stay comparable across crystals; proposed conditioning on unit-cell parameters to map samples back to physical cells.</li>
-      </ul>
-    </div>
-    <div class="item">
-      <div class="meta"><h3>Perceptual uncertainty-weighted neural radiance fields</h3><span class="when">2026</span></div>
-      <p class="who">CS 166 course project</p>
-      <ul>
-        <li>Reweighted the NeRF training loss with blur- and edge-based uncertainty maps so the model focuses on regions that look wrong to a viewer but that pixel-wise loss underweights; sharpened fine details and improved PSNR, SSIM, and LPIPS on the flower scene.</li>
-      </ul>
-    </div>
-    <div class="item">
-      <div class="meta"><h3>LLMs for preprocessing neural time-series data</h3><span class="when">2025</span></div>
-      <p class="who">CS 159 team project</p>
-      <ul>
-        <li>Used GPT-4o with retrieval-augmented generation to write EEG preprocessing code, comparing retrieval over a fixed set of relevant documents with retrieval over a broader corpus; generated code scored 93% and 96.7% respectively under LLM evaluation.</li>
-        <li>Found that a prompt example helped the narrow setting but led the broad one to copy the example almost exactly.</li>
-      </ul>
-    </div>
+<section id="projects" aria-labelledby="projects-h">
+  <h2 id="projects-h">Projects</h2>
+
+  <div class="entry">
+    <h3>Diffusion Priors for Recovering Crystal Structures<span class="now">current</span></h3>
+    <p class="venue">CS 163 team research project, 2026 to present</p>
+    <p>Building 3D diffusion priors to help recover crystal structures from electron diffraction, trained on 20,000 crystals that I converted into voxel grids keeping 99.1% of the original variance.</p>
+  </div>
+
+  <div class="entry">
+    <h3>StructTimeVAE: Predicting Pedestrian Paths in a Changing Scene</h3>
+    <p class="venue">CS 186 research project with Prof. Pietro Perona, 2026</p>
+    <p>A trajectory model with a recurrent scene memory that updates at every timestep. It <mark>cut error by 21% and 24%</mark> against no-scene and static-scene versions on the Stanford Drone Dataset.</p>
   </div>
 </section>
 
-<section id="talks" class="row">
-  <h2>Talks</h2>
-  <div>
-    <p class="talk"><b>2026.</b> <i>Synthetic data-driven knowledge integration for large language models.</i> Oral presentation, Yue Lab Group Meeting and SURF Summer Seminar Day, Caltech.</p>
-    <p class="talk"><b>2025.</b> <i>Exploring single- and multi-modal embedding spaces.</i> Oral presentation, Thomson Lab Group Meeting and SURF Summer Seminar Day, Caltech.</p>
-    <p class="talk"><b>2024.</b> <i>Developing GMM-consistent velocity profiles with 1D wave propagation: An ensemble Kalman inversion approach.</i> Oral presentation, Asimaki Group Meeting and SURF Summer Seminar Day, Caltech.</p>
+<section id="teaching" aria-labelledby="teaching-h">
+  <h2 id="teaching-h">Teaching and Service</h2>
+  <div class="entry">
+    <h3>Teaching Assistant, CS 148a: Deep Learning</h3>
+    <p class="venue">Caltech, 2026</p>
+    <p>Taught computer vision and NLP to more than 100 students and helped redesign the course around quizzes and hands-on projects.</p>
+  </div>
+  <div class="entry">
+    <h3>President, Undergraduate Computer Science Club</h3>
+    <p class="venue">Caltech, president since 2026, member since 2025</p>
+    <p>Run undergrad-only GPU servers so students can do research without paying for compute; helped triple membership.</p>
   </div>
 </section>
 
-<section id="teaching" class="row">
-  <h2>Teaching &amp; service</h2>
-  <div>
-    <div class="item">
-      <div class="meta"><h3>Teaching Assistant, CS 148a: Deep Learning</h3><span class="when">Jan – Mar 2026</span></div>
-      <ul>
-        <li>Taught computer vision and NLP to 100+ students in office hours, tailoring explanations to each student.</li>
-        <li>Helped redesign the course around in-person quizzes and hands-on projects: refined quizzes, created project datasets, and graded project reports.</li>
-      </ul>
-    </div>
-    <div class="item">
-      <div class="meta"><h3>Undergraduate Computer Science Club (UGCS)</h3><span class="when">Sept 2024 – present</span></div>
-      <p class="who">President since Sept 2026 · Member since Sept 2024</p>
-      <ul>
-        <li>Manage undergrad-only GPU servers (two NVIDIA RTX A5000s) so students can run research projects without paying for compute or waiting on shared clusters; helped triple membership to 30+ students.</li>
-      </ul>
-    </div>
-    <div class="item">
-      <div class="meta"><h3>Student Advocate, Caltech Equity and Title IX Office</h3><span class="when">2024 – present</span></div>
-      <ul>
-        <li>Support students facing discrimination and harassment, and serve as student representative on a campus-wide committee, giving feedback that helped improve informal reporting and prevention processes.</li>
-      </ul>
-    </div>
-    <div class="item">
-      <div class="meta"><h3>Vice President &amp; Webmaster, Venerable House</h3><span class="when">Sept 2024 – Feb 2026</span></div>
-      <ul>
-        <li>Organized events for 100+ members, including student-faculty dinners, and maintained the house website.</li>
-      </ul>
-    </div>
+<section id="education" aria-labelledby="education-h">
+  <h2 id="education-h">Education</h2>
+  <div class="entry">
+    <h3>B.S. in Computer Science</h3>
+    <p class="venue">California Institute of Technology, 2023 – 2027</p>
+    <p>Three-time Summer Undergraduate Research Fellow (SURF): Candace Rypisi Fellow (2026), Burger Fellow (2025), and Carl F. Braun Fellow (2024).</p>
   </div>
 </section>
 
-<section id="education" class="row">
-  <h2>Education &amp; awards</h2>
-  <div>
-    <div class="item">
-      <div class="meta"><h3>California Institute of Technology, B.S. Computer Science</h3><span class="when">2023 – 2027</span></div>
-      <p class="who">GPA 4.1 / 4.3</p>
-      <dl class="kv">
-        <dt>Coursework</dt><dd>Data Structures &amp; Algorithms, Deep Learning, LLMs for Reasoning, 3D Deep Learning, Computer and Biological Vision</dd>
-        <dt>Skills</dt><dd>Python, C/C++, Java, SQL, OCaml, LISP, PyTorch, TensorFlow, Hugging Face, scikit-learn</dd>
-      </dl>
-    </div>
-    <dl class="kv">
-      <dt>2024 – 2026</dt><dd>Caltech SURF Fellowships: Candace Rypisi (2026), Burger (2025), Carl F. Braun (2024)</dd>
-      <dt>2025, 2026</dt><dd>CSC Academic All-District Honoree, Caltech Division III Soccer</dd>
-      <dt>2021</dt><dd>VEX Robotics World Champion, 1st of 1,400 teams</dd>
-    </dl>
-  </div>
-</section>
 </main>
 
-<footer><div class="wrap">Amrita Pasupathy · apasupat@caltech.edu · Pasadena, CA</div></footer>
+<footer>
+  <p>Amrita Pasupathy · <a href="mailto:apasupat@caltech.edu">apasupat@caltech.edu</a> · Full details in my <a href="cv.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h8M8 9h2"/></svg>CV</a></p>
+</footer>
 
-<script>
-{
-const s=document.getElementById('g');
-const P=[
-  {id:'asimaki',t:'Seismic waves',y:'2024',x:.13,v:.62,k:6,c:'blue'},
-  {id:'thomson',t:'Image embeddings',y:'2025',x:.37,v:.3,k:9,c:'blue'},
-  {id:'perona',t:'Scenes over time',y:'2026',x:.63,v:.68,k:7,c:'blue'},
-  {id:'yue',t:'New knowledge in LLMs',y:'now',x:.87,v:.34,k:10,c:'red'}
-];
-const draw=()=>{
-  const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
-  const narrow=W<560;
-  const cx=W/2,cy=H/2;
-  const pos=P.map((p,i)=>narrow?{x:i%2?W*.72:W*.28,y:H*(.14+i*.24)}:{x:W*p.x,y:H*p.v});
-  const ix=narrow?{x:W*.5,y:H*.5}:{x:cx,y:cy};
-  let seed=7;const r=()=>(seed=seed*16807%2147483647)/2147483647;
-  let out='';
-  pos.forEach((q,i)=>{
-    const mx=(q.x+ix.x)/2,my=(q.y+ix.y)/2-(narrow?0:30);
-    out+=`<path d="M${ix.x},${ix.y} Q${mx},${my} ${q.x},${q.y}" fill="none" stroke="var(--${P[i].c})" stroke-width="1.6" stroke-opacity=".55"/>`;
-  });
-  pos.forEach((q,i)=>{
-    const p=P[i],R=narrow?30:Math.min(46,W*.045);
-    for(let j=0;j<p.k;j++){
-      const a=j/p.k*Math.PI*2+r()*.5,d=R+12+r()*(narrow?14:26);
-      const px=q.x+Math.cos(a)*d,py=q.y+Math.sin(a)*d*.8;
-      out+=`<line x1="${q.x}" y1="${q.y}" x2="${px}" y2="${py}" stroke="var(--${p.c})" stroke-opacity=".3"/><circle cx="${px}" cy="${py}" r="${2.5+r()*3}" fill="var(--${p.c})" fill-opacity=".55"/>`;
-    }
-    const ly=q.y+(narrow?0:R+28),lx=narrow?(i%2?q.x-R-40:q.x+R+40):q.x;
-    const anchor=narrow?(i%2?'end':'start'):'middle';
-    out+=`<a href="#${p.id}" aria-label="${p.t}, ${p.y}"><circle class="n" cx="${q.x}" cy="${q.y}" r="${R}" fill="var(--bg)" stroke="var(--${p.c})" stroke-width="2"/>`+
-      (p.c==='red'?`<circle class="pulse" cx="${q.x}" cy="${q.y}" r="${R*.55}" fill="var(--red)"/>`:`<circle cx="${q.x}" cy="${q.y}" r="${R*.35}" fill="var(--blue)" fill-opacity=".8"/>`)+
-      `<text x="${lx}" y="${ly-(narrow?6:0)}" text-anchor="${anchor}" font-size="15" font-weight="600" fill="var(--ink)">${p.t}</text>`+
-      `<text x="${lx}" y="${ly+(narrow?14:19)}" text-anchor="${anchor}" font-size="13" fill="var(--soft)">${p.y}</text></a>`;
-  });
-  out+=`<circle cx="${ix.x}" cy="${ix.y}" r="${narrow?16:20}" fill="var(--ink)"/><text x="${narrow?ix.x+24:ix.x}" y="${narrow?ix.y+5:ix.y-30}" text-anchor="${narrow?'start':'middle'}" font-size="14" font-weight="600" fill="var(--ink)">memory index</text>`;
-  s.innerHTML=out;
-};
-const ro=new ResizeObserver(draw);ro.observe(s);draw();
-}
-</script>
+</div>
 </body>
 </html>
